@@ -31,10 +31,10 @@ My research interests are centered on **Medicinal Chemistry**, specifically the 
 
 ## **🎓 Education**
 - ### **International University - Vietnam National University Ho Chi Minh City**
-  **2022 - Present**
+  **2022 - 2026**
   |:-----------------:|
   + ***Master of Science*** | ***Biotechnology***
-  + GPA: 89.5/100 (3.58/4.0)
+  + GPA: 87.7/100 (3.61/4.0)
 - ### **International University - Vietnam National University Ho Chi Minh City**
   **2016 - 2020**
   |:-----------------:|
@@ -112,10 +112,10 @@ My research interests are centered on **Medicinal Chemistry**, specifically the 
 ## **📚 Outputs**
 ### **📗 Publications**
 - **Chau, H.**, & Nguyen, T. (2024). Antimicrobial activities of *Docynia indica* fruit extracts. World Journal of Pharmacy and Pharmaceutical Sciences, 13(5), 1-10. [DOI: 10.20959/wjpps20245-26892](https://www.wjpps.com/Wjpps_controller/abstract_id/20195)
-
-### **📕 Submitted Manuscripts**
 - **Châu, N. T. H.**, Nguyễn, D. P., Trương, H. A. V., & Nguyễn, H. K. T. (submitted). Hợp chất hữu cơ dễ bay hơi và hoạt tính ức chế tyrosinase của dịch chiết quả táo mèo (*Docynia indica*) [Volatile organic compounds and anti-tyrosinase activity of *Docynia indica* fruit extracts]. Manuscript submitted to Tạp chí Phân tích Hóa, Lý và Sinh học [Journal of Analytical Sciences].
 
+### **📕 Submitted Manuscripts**
+- 
 ### **📘 Conference Presentations**
 #### ***Poster Presentation***
 - **Chau, N. T. H.**, & Nguyen, H. K. T. (2023, November). Composition, polyphenol content, antimicrobial and antioxidant activity of *Docynia indica* fruit extract. Fourth Scientific Conference for Students 2023, International University - VNU HCMC, Ho Chi Minh City, Vietnam.
