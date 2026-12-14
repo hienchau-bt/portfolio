@@ -52,8 +52,8 @@ My research interests are centered on **Medicinal Chemistry**, specifically the 
 |:---:|:---:|:---:|:---:|
 
 ### **💻 Dry-lab**
-| Molecular Docking | GraphPad Prism |
-|:---:|:---:|
+| Molecular Docking | Network Pharmacology Analysis | GraphPad Prism |
+|:---:|:---:|:---:|
 
 ### **💡 Other Professional Skills**
 | Scientific Writing | Critical Thinking | Data Aanalysis |
