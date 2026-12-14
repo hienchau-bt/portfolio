@@ -1,5 +1,5 @@
 # **✨ Chau Ngoc Thao Hien ✨**
-### Biotechnology Researcher 👩‍🔬 Prospective PhD Student
+### Biotechnology Researcher 👩‍🔬 Prospective PhD Applicant
 
 ---
 
